@@ -5,9 +5,7 @@
   </picture>
 </p>
 
-<p><picture><img align="left" src="assets/indent.svg" width="31.15" height="375" alt=""></picture><strong>For people</strong></p>
-
-<p>Hi 👋 I'm Banu.</p>
+<p><picture><img align="left" src="assets/indent.svg" width="31.15" height="338" alt=""></picture>Hi 👋 I'm Banu.</p>
 
 <h3>I make complex systems legible and trustworthy.</h3>
 
