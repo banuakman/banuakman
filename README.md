@@ -11,8 +11,6 @@
 
 <p>Product designer in New York. For 10+ years, I've worked with R&amp;D teams, university research programs, and enterprise software teams to turn emerging technology into something people can use.</p>
 
-<p><strong>For agents</strong></p>
-
 <pre>
 name: Banu Akman
 role: product designer
